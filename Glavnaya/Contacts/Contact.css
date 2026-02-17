@@ -1,0 +1,128 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.page{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header{
+  padding: 20px 0;
+}
+
+.container{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+}
+
+.logo img{
+  width: 80px;
+  height: auto;
+}
+
+.menu{
+  white-space: nowrap;
+}
+
+.menu a{
+  margin-left: 30px;
+  text-decoration: none;
+  color: rgb(22, 3, 3);
+  font-size: 22px;
+}
+
+.menu a span{
+  color: orange;
+}
+
+.support{
+  margin-top: 60px;
+  text-align: center;
+}
+
+.support h1{
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.actions{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.btn{
+  background: #ffe000;
+  border: none;
+  padding: 12px 50px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.support-imgs{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto 40px;
+}
+
+.support-imgs img{
+  width: 230px;
+  height: auto;
+  display: block;
+}
+
+.yellow-line{
+
+  width: 800px;          
+  height: 8px;        
+  background: #ffe600; 
+  border-radius: 999px;
+  margin: 40px auto;  
+
+
+}
+.contacts{
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.contact{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 22px;
+  justify-content: center;
+ 
+}
+.icon{
+  width: 40px;
+  font-size: 26px;
+  
+}
+.adress{
+  font-weight: 500;
+}
+
